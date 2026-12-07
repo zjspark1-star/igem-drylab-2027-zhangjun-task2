@@ -1,0 +1,29 @@
+{
+  "1EMA": {
+    "source": "https://files.rcsb.org/download/1EMA.pdb",
+    "rawSha256LF": "f1b9fdc2b871cc41f21f645a21b4948ce12d79b29197256330b108c9b503b088",
+    "displaySha256LF": "b3b492c721f775288f88907e7dc66a2ebca65690c5c242fb2f16019231f27540",
+    "chains": "A",
+    "atoms": 1771,
+    "waterRecordsRemoved": 95,
+    "alternateRecordsRemoved": 0
+  },
+  "1M17": {
+    "source": "https://files.rcsb.org/download/1M17.pdb",
+    "rawSha256LF": "5b020cd186307d657de80611793554b074f6936a3443d33f81d9b1a58004962e",
+    "displaySha256LF": "9ad72510cda623a00a3d209fea971a586b1efab210e9d8c921f3551fe37c7a31",
+    "chains": "A",
+    "atoms": 2526,
+    "waterRecordsRemoved": 20,
+    "alternateRecordsRemoved": 14
+  },
+  "1BRS": {
+    "source": "https://files.rcsb.org/download/1BRS.pdb",
+    "rawSha256LF": "0076aae54252706a8c8c02f7b1e71ce2394b0e928b413590b4ac12aade9e8f6c",
+    "displaySha256LF": "579578c5e0c420d8dab698a7438169bfe1063a662ad9a156239c18d28517f9a9",
+    "chains": "AD",
+    "atoms": 1557,
+    "waterRecordsRemoved": 222,
+    "alternateRecordsRemoved": 2
+  }
+}
